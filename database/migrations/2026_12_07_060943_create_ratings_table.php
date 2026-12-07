@@ -6,27 +6,20 @@ use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
 {
-    /**
-     * Run the migrations.
-     */
-   public function up(): void
-{
-    Schema::create('ratings', function (Blueprint $table) {
-        $table->id();
+    public function up(): void
+    {
+        Schema::create('ratings', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('film_id')->constrained()->cascadeOnDelete();
+            $table->foreignId('user_id')->constrained()->cascadeOnDelete();
+            $table->unsignedTinyInteger('ball');
+            $table->timestamps();
+            $table->unique(['film_id', 'user_id']);
+        });
+    }
 
-        $table->foreignId('film_id')
-            ->constrained('films');
-
-        $table->foreignId('user_id')
-            ->constrained('users');
-
-        $table->unsignedTinyInteger('ball');
-
-        $table->timestamps();
-    });
-}
-
-public function down(): void
-{
-    Schema::dropIfExists('ratings');
-}
+    public function down(): void
+    {
+        Schema::dropIfExists('ratings');
+    }
+};

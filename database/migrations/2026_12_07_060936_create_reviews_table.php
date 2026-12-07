@@ -6,33 +6,21 @@ use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
 {
-    /**
-     * Run the migrations.
-     */
     public function up(): void
-{
-    Schema::create('reviews', function (Blueprint $table) {
-        $table->id();
+    {
+        Schema::create('reviews', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('film_id')->constrained();
+            $table->foreignId('user_id')->constrained();
+            $table->text('message');
+            $table->boolean('is_approved')->default(false);
+            $table->timestamps();
+            $table->softDeletes();
+        });
+    }
 
-        $table->foreignId('film_id')
-            ->constrained('films');
-
-        $table->foreignId('user_id')
-            ->constrained('users');
-
-        $table->text('message');
-
-        $table->timestamps();
-
-        $table->boolean('is_approved')->default(false);
-
-        $table->softDeletes();
-    });
-}
-
-public function down(): void
-{
-    Schema::dropIfExists('reviews');
-}
-
-   
+    public function down(): void
+    {
+        Schema::dropIfExists('reviews');
+    }
+};

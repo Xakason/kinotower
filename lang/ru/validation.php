@@ -1,6 +1,8 @@
 <?php
 
 return [
+    'date_format' => 'Поле «:attribute» должно быть датой в формате :format.',
+    'between' => ['numeric' => 'Поле «:attribute» должно быть между :min и :max.'],
     'required' => 'Поле «:attribute» обязательно.',
     'string' => 'Поле «:attribute» должно быть строкой.',
     'integer' => 'Поле «:attribute» должно быть целым числом.',

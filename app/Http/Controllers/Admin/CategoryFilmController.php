@@ -3,10 +3,9 @@
 namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
+use App\Http\Requests\Admin\AttachFilmCategoryRequest;
 use App\Models\Category;
 use App\Models\Film;
-use Illuminate\Http\Request;
-use Illuminate\Validation\Rule;
 
 class CategoryFilmController extends Controller
 {
@@ -23,12 +22,9 @@ class CategoryFilmController extends Controller
         ]);
     }
 
-    public function store(Request $request, Film $film)
+    public function store(AttachFilmCategoryRequest $request, Film $film)
     {
-        $data = $request->validate(['category_id' => [
-            'required', 'integer', Rule::exists('categories', 'id')->whereNull('deleted_at'),
-            Rule::unique('category_films', 'category_id')->where('film_id', $film->id),
-        ]], ['category_id.unique' => 'Этот жанр уже назначен фильму.']);
+        $data = $request->validated();
         $film->categories()->syncWithoutDetaching([$data['category_id']]);
 
         return redirect()->route('admin.films.categories.index', $film)->with('success', 'Жанр назначен фильму.');

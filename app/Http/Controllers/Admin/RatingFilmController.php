@@ -3,16 +3,15 @@
 namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
+use App\Http\Requests\Admin\FilmActivityFilterRequest;
 use App\Models\Film;
 use App\Models\Rating;
-use Illuminate\Http\Request;
-use Illuminate\Validation\Rule;
 
 class RatingFilmController extends Controller
 {
-    public function index(Request $request)
+    public function index(FilmActivityFilterRequest $request)
     {
-        $data = $request->validate(['film_id' => ['nullable', 'integer', Rule::exists('films', 'id')]]);
+        $data = $request->validated();
         $ratings = Rating::with(['film' => fn ($query) => $query->withTrashed(), 'user' => fn ($query) => $query->withTrashed()])
             ->when($data['film_id'] ?? null, fn ($query, $id) => $query->where('film_id', $id))
             ->latest()->orderByDesc('id')->paginate(15)->withQueryString();

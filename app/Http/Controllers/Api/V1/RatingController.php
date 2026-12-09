@@ -2,10 +2,10 @@
 
 namespace App\Http\Controllers\Api\V1;
 
+use App\Http\Requests\Api\V1\StoreRatingRequest;
 use App\Http\Resources\Api\V1\RatingResource;
 use Illuminate\Database\UniqueConstraintViolationException;
 use Illuminate\Http\Request;
-use Illuminate\Validation\Rule;
 
 class RatingController extends ApiController
 {
@@ -18,11 +18,10 @@ class RatingController extends ApiController
         )]);
     }
 
-    public function store(Request $request, string $userId)
+    public function store(StoreRatingRequest $request, string $userId)
     {
-        $user = $this->owner($request, $userId);
-        $data = $request->validate(['film_id' => ['required', 'integer', Rule::exists('films', 'id')->whereNull('deleted_at')],
-            'ball' => ['required', 'integer', 'between:1,5']]);
+        $user = $request->owner();
+        $data = $request->validated();
         try {
             $rating = $user->ratings()->create($data);
         } catch (UniqueConstraintViolationException) {

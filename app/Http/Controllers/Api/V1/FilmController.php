@@ -2,25 +2,16 @@
 
 namespace App\Http\Controllers\Api\V1;
 
+use App\Http\Requests\Api\V1\FilmIndexRequest;
 use App\Http\Resources\Api\V1\FilmResource;
 use App\Http\Resources\Api\V1\PublicReviewResource;
 use App\Models\Film;
-use Illuminate\Http\Request;
-use Illuminate\Validation\Rule;
 
 class FilmController extends ApiController
 {
-    public function index(Request $request)
+    public function index(FilmIndexRequest $request)
     {
-        $filters = $request->validate([
-            'page' => ['sometimes', 'integer', 'min:1', 'max:2147483647'],
-            'size' => ['sometimes', 'integer', 'min:1', 'max:2147483647'],
-            'sortBy' => ['sometimes', Rule::in(['name', 'year', 'rating'])],
-            'sortDir' => ['sometimes', Rule::in(['asc', 'desc'])],
-            'category' => ['sometimes', 'integer', 'min:0'],
-            'country' => ['sometimes', 'integer', 'min:0'],
-            'search' => ['nullable', 'string', 'max:150'],
-        ]);
+        $filters = $request->validated();
         $query = $this->catalogue()
             ->when($filters['category'] ?? 0, fn ($q, $id) => $q->whereHas('categories', fn ($categories) => $categories->whereKey($id)))
             ->when($filters['country'] ?? 0, fn ($q, $id) => $q->where('country_id', $id))

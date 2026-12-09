@@ -3,10 +3,9 @@
 namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
+use App\Http\Requests\Admin\CountryRequest;
+use App\Http\Requests\Admin\DestroyCountryRequest;
 use App\Models\Country;
-use Illuminate\Http\Request;
-use Illuminate\Validation\Rule;
-use Illuminate\Validation\ValidationException;
 
 class CountryController extends Controller
 {
@@ -20,9 +19,9 @@ class CountryController extends Controller
         return view('admin.countries.form', ['country' => new Country]);
     }
 
-    public function store(Request $request)
+    public function store(CountryRequest $request)
     {
-        Country::create($this->validated($request));
+        Country::create($request->validated());
 
         return redirect()->route('admin.countries.index')->with('success', 'Страна добавлена.');
     }
@@ -32,25 +31,17 @@ class CountryController extends Controller
         return view('admin.countries.form', compact('country'));
     }
 
-    public function update(Request $request, Country $country)
+    public function update(CountryRequest $request, Country $country)
     {
-        $country->update($this->validated($request, $country));
+        $country->update($request->validated());
 
         return redirect()->route('admin.countries.index')->with('success', 'Страна обновлена.');
     }
 
-    public function destroy(Country $country)
+    public function destroy(DestroyCountryRequest $request, Country $country)
     {
-        if ($country->films()->withTrashed()->exists()) {
-            throw ValidationException::withMessages(['country' => 'Нельзя удалить страну: с ней связаны фильмы, в том числе удалённые. Сначала измените страну этих фильмов.']);
-        }
         $country->delete();
 
         return redirect()->route('admin.countries.index')->with('success', 'Страна удалена.');
-    }
-
-    private function validated(Request $request, ?Country $country = null): array
-    {
-        return $request->validate(['name' => ['required', 'string', 'max:50', Rule::unique('countries')->ignore($country)]]);
     }
 }

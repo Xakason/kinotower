@@ -3,16 +3,15 @@
 namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
+use App\Http\Requests\Admin\FilmActivityFilterRequest;
 use App\Models\Film;
 use App\Models\Review;
-use Illuminate\Http\Request;
-use Illuminate\Validation\Rule;
 
 class ReviewFilmController extends Controller
 {
-    public function index(Request $request)
+    public function index(FilmActivityFilterRequest $request)
     {
-        $data = $request->validate(['film_id' => ['nullable', 'integer', Rule::exists('films', 'id')]]);
+        $data = $request->validated();
         $filmId = $data['film_id'] ?? null;
         $reviews = Review::with(['film' => fn ($query) => $query->withTrashed(), 'user' => fn ($query) => $query->withTrashed()])
             ->when($filmId, fn ($query) => $query->where('film_id', $filmId))

@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Api\V1;
 
 use App\Casts\UserPassword;
 use App\Http\Requests\Api\V1\ProfileRequest;
+use App\Http\Requests\Api\V1\SigninRequest;
 use App\Models\User;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
@@ -21,12 +22,9 @@ class AuthController extends ApiController
         });
     }
 
-    public function signin(Request $request)
+    public function signin(SigninRequest $request)
     {
-        $data = $request->validate([
-            'email' => ['required', 'string', 'email', 'min:4', 'max:50'],
-            'password' => ['required', 'string', 'min:6', 'max:65536'],
-        ]);
+        $data = $request->validated();
         $user = User::where('email', $data['email'])->first();
         $bcryptTooLong = $user && password_get_info($user->password)['algoName'] === 'bcrypt' && strlen($data['password']) > 72;
         if (! $user || $bcryptTooLong || ! password_verify($data['password'], $user->password)) {

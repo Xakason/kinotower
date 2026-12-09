@@ -3,21 +3,17 @@
 namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
+use App\Http\Requests\Admin\FilmFilterRequest;
 use App\Http\Requests\Admin\FilmRequest;
 use App\Models\Category;
 use App\Models\Country;
 use App\Models\Film;
-use Illuminate\Http\Request;
-use Illuminate\Validation\Rule;
 
 class FilmController extends Controller
 {
-    public function index(Request $request)
+    public function index(FilmFilterRequest $request)
     {
-        $filters = $request->validate([
-            'country_id' => ['nullable', 'integer', Rule::exists('countries', 'id')],
-            'category_id' => ['nullable', 'integer', Rule::exists('categories', 'id')->whereNull('deleted_at')],
-        ]);
+        $filters = $request->validated();
         $films = Film::with(['country', 'categories'])
             ->when($filters['country_id'] ?? null, fn ($query, $id) => $query->where('country_id', $id))
             ->when($filters['category_id'] ?? null, fn ($query, $id) => $query->whereHas('categories', fn ($genres) => $genres->whereKey($id)))

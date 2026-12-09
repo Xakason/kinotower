@@ -2,9 +2,9 @@
 
 namespace App\Http\Controllers\Api\V1;
 
+use App\Http\Requests\Api\V1\StoreReviewRequest;
 use App\Http\Resources\Api\V1\ReviewResource;
 use Illuminate\Http\Request;
-use Illuminate\Validation\Rule;
 
 class ReviewController extends ApiController
 {
@@ -17,11 +17,10 @@ class ReviewController extends ApiController
         )]);
     }
 
-    public function store(Request $request, string $userId)
+    public function store(StoreReviewRequest $request, string $userId)
     {
-        $user = $this->owner($request, $userId);
-        $data = $request->validate(['film_id' => ['required', 'integer', Rule::exists('films', 'id')->whereNull('deleted_at')],
-            'message' => ['required', 'string', 'min:4', 'max:1024']]);
+        $user = $request->owner();
+        $data = $request->validated();
         $review = $user->reviews()->create($data);
 
         return (new ReviewResource($review->load('film')))->response()->setStatusCode(201);

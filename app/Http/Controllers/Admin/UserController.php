@@ -3,15 +3,14 @@
 namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
+use App\Http\Requests\Admin\UserFilterRequest;
 use App\Models\User;
-use Illuminate\Http\Request;
-use Illuminate\Validation\Rule;
 
 class UserController extends Controller
 {
-    public function index(Request $request)
+    public function index(UserFilterRequest $request)
     {
-        $data = $request->validate(['status' => ['nullable', Rule::in(['active', 'deleted', 'all'])]]);
+        $data = $request->validated();
         $status = $data['status'] ?? 'active';
         $users = User::with('gender')
             ->when($status === 'deleted', fn ($query) => $query->onlyTrashed())

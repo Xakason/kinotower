@@ -1,0 +1,22 @@
+meta {
+  name: Countries
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/countries
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/json
+}
+
+tests {
+  test("Expected HTTP status", function () {
+    expect(res.getStatus()).to.equal(200);
+  });
+}
+

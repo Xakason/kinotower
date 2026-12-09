@@ -1,0 +1,47 @@
+meta {
+  name: Signup temporary viewer
+  type: http
+  seq: 7
+}
+
+post {
+  url: {{baseUrl}}/auth/signup
+  body: json
+  auth: none
+}
+
+headers {
+  Accept: application/json
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "fio": "Bruno Demo Viewer",
+    "email": "{{email}}",
+    "password": "{{password}}",
+    "birthday": "2000-04-15",
+    "gender_id": "{{genderId}}"
+  }
+}
+
+script:pre-request {
+  bru.setVar("email", "bruno-" + Date.now() + "@demo.kinotower.test");
+}
+
+script:post-response {
+  if (res.getStatus() === 201) {
+    const body = res.getBody();
+    bru.setVar("token", body.token);
+    bru.setVar("signupToken", body.token);
+    bru.setVar("userId", body.id);
+    bru.setVar("signupUserId", body.id);
+  }
+}
+
+tests {
+  test("Expected HTTP status", function () {
+    expect(res.getStatus()).to.equal(201);
+  });
+}
+

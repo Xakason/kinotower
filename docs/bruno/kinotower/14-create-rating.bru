@@ -1,0 +1,38 @@
+meta {
+  name: Create rating
+  type: http
+  seq: 14
+}
+
+post {
+  url: {{baseUrl}}/users/{{userId}}/ratings
+  body: json
+  auth: bearer
+}
+
+headers {
+  Accept: application/json
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "film_id": "{{filmId}}",
+    "ball": 5
+  }
+}
+
+script:post-response {
+  if (res.getStatus() === 201) bru.setVar("ratingId", res.getBody().id);
+}
+
+tests {
+  test("Expected HTTP status", function () {
+    expect(res.getStatus()).to.equal(201);
+  });
+}
+

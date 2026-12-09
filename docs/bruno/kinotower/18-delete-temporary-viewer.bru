@@ -1,0 +1,32 @@
+meta {
+  name: Delete temporary viewer
+  type: http
+  seq: 18
+}
+
+delete {
+  url: {{baseUrl}}/users
+  body: none
+  auth: bearer
+}
+
+headers {
+  Accept: application/json
+}
+
+auth:bearer {
+  token: {{signupToken}}
+}
+
+script:pre-request {
+  if (!bru.getVar("signupToken") || bru.getVar("userId") !== bru.getVar("signupUserId")) {
+    throw new Error("Run Signup temporary viewer first. This request only deletes the viewer created by this collection.");
+  }
+}
+
+tests {
+  test("Expected HTTP status", function () {
+    expect(res.getStatus()).to.equal(204);
+  });
+}
+

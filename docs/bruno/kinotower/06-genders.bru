@@ -1,0 +1,27 @@
+meta {
+  name: Genders
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/genders
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/json
+}
+
+script:post-response {
+  const body = res.getBody();
+  if (body.genders && body.genders.length) bru.setVar("genderId", body.genders[0].id);
+}
+
+tests {
+  test("Expected HTTP status", function () {
+    expect(res.getStatus()).to.equal(200);
+  });
+}
+

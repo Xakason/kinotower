@@ -1,0 +1,38 @@
+meta {
+  name: Create review
+  type: http
+  seq: 11
+}
+
+post {
+  url: {{baseUrl}}/users/{{userId}}/reviews
+  body: json
+  auth: bearer
+}
+
+headers {
+  Accept: application/json
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "film_id": "{{filmId}}",
+    "message": "Bruno API test review"
+  }
+}
+
+script:post-response {
+  if (res.getStatus() === 201) bru.setVar("reviewId", res.getBody().id);
+}
+
+tests {
+  test("Expected HTTP status", function () {
+    expect(res.getStatus()).to.equal(201);
+  });
+}
+

@@ -1,0 +1,26 @@
+meta {
+  name: Delete created rating
+  type: http
+  seq: 16
+}
+
+delete {
+  url: {{baseUrl}}/users/{{userId}}/ratings/{{ratingId}}
+  body: none
+  auth: bearer
+}
+
+headers {
+  Accept: application/json
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+tests {
+  test("Expected HTTP status", function () {
+    expect(res.getStatus()).to.equal(204);
+  });
+}
+

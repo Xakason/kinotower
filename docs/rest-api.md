@@ -130,3 +130,7 @@ Content-Type: application/json
 
 Импортируйте [коллекцию](kinotower.postman_collection.json). Переменная baseUrl уже указывает на локальный /api/v1. После Signup или Signin коллекция сохраняет token и userId автоматически. Укажите существующий filmId и genderId; запросы закрытых маршрутов наследуют Bearer token коллекции. Демонстрационные данные не являются учётными данными действующего пользователя.
 
+## Bruno и демо-данные
+
+Доступна [нативная коллекция Bruno](bruno/kinotower/README.md) с 18 запросами, автоматической передачей токенов и проверками HTTP-статусов. Перед проверкой выполните `php artisan db:seed --class=DemoSeeder`. Фикстуры пользователей, фильмов, отзывов и оценок описаны [здесь](../database/fixtures/demo/README.md).
+

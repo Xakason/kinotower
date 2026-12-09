@@ -1,0 +1,22 @@
+meta {
+  name: Film details
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/films/{{filmId}}
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/json
+}
+
+tests {
+  test("Expected HTTP status", function () {
+    expect(res.getStatus()).to.equal(200);
+  });
+}
+

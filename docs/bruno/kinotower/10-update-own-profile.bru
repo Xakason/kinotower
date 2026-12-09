@@ -1,0 +1,36 @@
+meta {
+  name: Update own profile
+  type: http
+  seq: 10
+}
+
+put {
+  url: {{baseUrl}}/users
+  body: json
+  auth: bearer
+}
+
+headers {
+  Accept: application/json
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "fio": "Bruno Updated Viewer",
+    "email": "{{email}}",
+    "birthday": "2000-04-15",
+    "gender_id": "{{genderId}}"
+  }
+}
+
+tests {
+  test("Expected HTTP status", function () {
+    expect(res.getStatus()).to.equal(200);
+  });
+}
+

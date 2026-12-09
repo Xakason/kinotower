@@ -1,0 +1,195 @@
+[
+  {
+    "user": "viewer-1",
+    "film": "film-01",
+    "message": "Демо-отзыв 01: Увлекательная история и приятная атмосфера.",
+    "is_approved": false,
+    "created_at": "2026-12-02T12:00:00Z",
+    "deleted": false
+  },
+  {
+    "user": "viewer-2",
+    "film": "film-02",
+    "message": "Демо-отзыв 02: Подойдёт для семейного просмотра.",
+    "is_approved": true,
+    "created_at": "2026-12-03T12:00:00Z",
+    "deleted": false
+  },
+  {
+    "user": "viewer-3",
+    "film": "film-03",
+    "message": "Демо-отзыв 03: Понравились музыка и работа художников.",
+    "is_approved": true,
+    "created_at": "2026-12-04T12:00:00Z",
+    "deleted": false
+  },
+  {
+    "user": "viewer-4",
+    "film": "film-04",
+    "message": "Демо-отзыв 04: Интересная идея, хочется обсудить финал.",
+    "is_approved": false,
+    "created_at": "2026-12-05T12:00:00Z",
+    "deleted": false
+  },
+  {
+    "user": "viewer-5",
+    "film": "film-05",
+    "message": "Демо-отзыв 05: Хороший фильм для спокойного вечера.",
+    "is_approved": true,
+    "created_at": "2026-12-06T12:00:00Z",
+    "deleted": false
+  },
+  {
+    "user": "viewer-6",
+    "film": "film-06",
+    "message": "Демо-отзыв 06: Красивые пейзажи и добрые персонажи.",
+    "is_approved": true,
+    "created_at": "2026-12-07T12:00:00Z",
+    "deleted": false
+  },
+  {
+    "user": "viewer-1",
+    "film": "film-07",
+    "message": "Демо-отзыв 07: Увлекательная история и приятная атмосфера.",
+    "is_approved": false,
+    "created_at": "2026-12-08T12:00:00Z",
+    "deleted": false
+  },
+  {
+    "user": "viewer-2",
+    "film": "film-08",
+    "message": "Демо-отзыв 08: Подойдёт для семейного просмотра.",
+    "is_approved": true,
+    "created_at": "2026-12-02T12:00:00Z",
+    "deleted": false
+  },
+  {
+    "user": "viewer-3",
+    "film": "film-09",
+    "message": "Демо-отзыв 09: Понравились музыка и работа художников.",
+    "is_approved": true,
+    "created_at": "2026-12-03T12:00:00Z",
+    "deleted": false
+  },
+  {
+    "user": "viewer-4",
+    "film": "film-10",
+    "message": "Демо-отзыв 10: Интересная идея, хочется обсудить финал.",
+    "is_approved": false,
+    "created_at": "2026-12-04T12:00:00Z",
+    "deleted": false
+  },
+  {
+    "user": "viewer-5",
+    "film": "film-01",
+    "message": "Демо-отзыв 11: Хороший фильм для спокойного вечера.",
+    "is_approved": true,
+    "created_at": "2026-12-05T12:00:00Z",
+    "deleted": false
+  },
+  {
+    "user": "viewer-6",
+    "film": "film-02",
+    "message": "Демо-отзыв 12: Красивые пейзажи и добрые персонажи.",
+    "is_approved": true,
+    "created_at": "2026-12-06T12:00:00Z",
+    "deleted": false
+  },
+  {
+    "user": "viewer-1",
+    "film": "film-03",
+    "message": "Демо-отзыв 13: Увлекательная история и приятная атмосфера.",
+    "is_approved": false,
+    "created_at": "2026-12-07T12:00:00Z",
+    "deleted": false
+  },
+  {
+    "user": "viewer-2",
+    "film": "film-04",
+    "message": "Демо-отзыв 14: Подойдёт для семейного просмотра.",
+    "is_approved": true,
+    "created_at": "2026-12-08T12:00:00Z",
+    "deleted": false
+  },
+  {
+    "user": "viewer-3",
+    "film": "film-05",
+    "message": "Демо-отзыв 15: Понравились музыка и работа художников.",
+    "is_approved": true,
+    "created_at": "2026-12-02T12:00:00Z",
+    "deleted": false
+  },
+  {
+    "user": "viewer-4",
+    "film": "film-06",
+    "message": "Демо-отзыв 16: Интересная идея, хочется обсудить финал.",
+    "is_approved": false,
+    "created_at": "2026-12-03T12:00:00Z",
+    "deleted": false
+  },
+  {
+    "user": "viewer-5",
+    "film": "film-07",
+    "message": "Демо-отзыв 17: Хороший фильм для спокойного вечера.",
+    "is_approved": true,
+    "created_at": "2026-12-04T12:00:00Z",
+    "deleted": false
+  },
+  {
+    "user": "viewer-6",
+    "film": "film-08",
+    "message": "Демо-отзыв 18: Красивые пейзажи и добрые персонажи.",
+    "is_approved": true,
+    "created_at": "2026-12-05T12:00:00Z",
+    "deleted": false
+  },
+  {
+    "user": "viewer-1",
+    "film": "film-09",
+    "message": "Демо-отзыв 19: Увлекательная история и приятная атмосфера.",
+    "is_approved": false,
+    "created_at": "2026-12-06T12:00:00Z",
+    "deleted": false
+  },
+  {
+    "user": "viewer-2",
+    "film": "film-10",
+    "message": "Демо-отзыв 20: Подойдёт для семейного просмотра.",
+    "is_approved": true,
+    "created_at": "2026-12-07T12:00:00Z",
+    "deleted": false
+  },
+  {
+    "user": "viewer-3",
+    "film": "film-01",
+    "message": "Демо-отзыв 21: Понравились музыка и работа художников.",
+    "is_approved": true,
+    "created_at": "2026-12-08T12:00:00Z",
+    "deleted": true
+  },
+  {
+    "user": "viewer-4",
+    "film": "film-02",
+    "message": "Демо-отзыв 22: Интересная идея, хочется обсудить финал.",
+    "is_approved": false,
+    "created_at": "2026-12-02T12:00:00Z",
+    "deleted": true
+  },
+  {
+    "user": "viewer-5",
+    "film": "film-03",
+    "message": "Демо-отзыв 23: Хороший фильм для спокойного вечера.",
+    "is_approved": true,
+    "created_at": "2026-12-03T12:00:00Z",
+    "deleted": true
+  },
+  {
+    "user": "viewer-6",
+    "film": "film-04",
+    "message": "Демо-отзыв 24: Красивые пейзажи и добрые персонажи.",
+    "is_approved": true,
+    "created_at": "2026-12-04T12:00:00Z",
+    "deleted": true
+  }
+]
+

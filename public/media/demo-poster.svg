@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="720" viewBox="0 0 480 720">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#201b36"/><stop offset="1" stop-color="#7856ed"/></linearGradient></defs>
+  <rect width="480" height="720" rx="24" fill="url(#bg)"/>
+  <circle cx="240" cy="310" r="96" fill="#fff" fill-opacity=".1"/>
+  <path d="M218 266v88l72-44z" fill="#d7c9ff"/>
+  <text x="240" y="510" fill="white" font-family="Arial,sans-serif" font-size="36" font-weight="bold" text-anchor="middle">KINOTOWER</text>
+  <text x="240" y="550" fill="#d7c9ff" font-family="Arial,sans-serif" font-size="18" letter-spacing="5" text-anchor="middle">DEMO CATALOGUE</text>
+</svg>

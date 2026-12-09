@@ -1,0 +1,63 @@
+[
+  {
+    "key": "viewer-1",
+    "fio": "Демо Зритель 1",
+    "email": "viewer1@demo.kinotower.test",
+    "password": "DemoPass123!",
+    "birthday": "1990-04-15",
+    "gender": "Мужской",
+    "created_at": "2026-12-01T09:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "viewer-2",
+    "fio": "Демо Зритель 2",
+    "email": "viewer2@demo.kinotower.test",
+    "password": "DemoPass123!",
+    "birthday": "1991-04-15",
+    "gender": "Женский",
+    "created_at": "2026-12-01T09:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "viewer-3",
+    "fio": "Демо Зритель 3",
+    "email": "viewer3@demo.kinotower.test",
+    "password": "DemoPass123!",
+    "birthday": "1992-04-15",
+    "gender": "Мужской",
+    "created_at": "2026-12-01T09:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "viewer-4",
+    "fio": "Демо Зритель 4",
+    "email": "viewer4@demo.kinotower.test",
+    "password": "DemoPass123!",
+    "birthday": "1993-04-15",
+    "gender": "Женский",
+    "created_at": "2026-12-01T09:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "viewer-5",
+    "fio": "Демо Зритель 5",
+    "email": "viewer5@demo.kinotower.test",
+    "password": "DemoPass123!",
+    "birthday": "1994-04-15",
+    "gender": "Мужской",
+    "created_at": "2026-12-01T09:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "viewer-6",
+    "fio": "Демо Зритель 6",
+    "email": "viewer6@demo.kinotower.test",
+    "password": "DemoPass123!",
+    "birthday": "1995-04-15",
+    "gender": "Женский",
+    "created_at": "2026-12-01T09:00:00Z",
+    "deleted": true
+  }
+]
+

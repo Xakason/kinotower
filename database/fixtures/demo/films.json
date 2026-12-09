@@ -1,0 +1,329 @@
+[
+  {
+    "key": "film-01",
+    "name": "[Демо] Лесная тропа",
+    "country": "Казахстан",
+    "categories": [
+      "Приключения",
+      "Анимация"
+    ],
+    "duration": 80,
+    "year_of_issue": 2007,
+    "age": 0,
+    "link_img": "/media/demo-poster.svg",
+    "link_kinopoisk": null,
+    "link_video": "/media/demo.mp4",
+    "created_at": "2026-12-01T10:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "film-02",
+    "name": "[Демо] Путешествие воздушного змея",
+    "country": "Россия",
+    "categories": [
+      "Анимация"
+    ],
+    "duration": 83,
+    "year_of_issue": 2008,
+    "age": 6,
+    "link_img": null,
+    "link_kinopoisk": null,
+    "link_video": "/media/demo.mp4",
+    "created_at": "2026-12-02T10:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "film-03",
+    "name": "[Демо] Секрет старого маяка",
+    "country": "США",
+    "categories": [
+      "Документальный"
+    ],
+    "duration": 86,
+    "year_of_issue": 2009,
+    "age": 12,
+    "link_img": "/media/demo-poster.svg",
+    "link_kinopoisk": null,
+    "link_video": "/media/demo.mp4",
+    "created_at": "2026-12-03T10:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "film-04",
+    "name": "[Демо] Город добрых историй",
+    "country": "Франция",
+    "categories": [
+      "Комедия",
+      "Фантастика"
+    ],
+    "duration": 89,
+    "year_of_issue": 2010,
+    "age": 0,
+    "link_img": null,
+    "link_kinopoisk": null,
+    "link_video": "/media/demo.mp4",
+    "created_at": "2026-12-04T10:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "film-05",
+    "name": "[Демо] Экспедиция к озеру",
+    "country": "Япония",
+    "categories": [
+      "Фантастика"
+    ],
+    "duration": 92,
+    "year_of_issue": 2011,
+    "age": 6,
+    "link_img": "/media/demo-poster.svg",
+    "link_kinopoisk": null,
+    "link_video": "/media/demo.mp4",
+    "created_at": "2026-12-05T10:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "film-06",
+    "name": "[Демо] Робот и садовник",
+    "country": "Великобритания",
+    "categories": [
+      "Драма"
+    ],
+    "duration": 95,
+    "year_of_issue": 2012,
+    "age": 12,
+    "link_img": null,
+    "link_kinopoisk": null,
+    "link_video": "/media/demo.mp4",
+    "created_at": "2026-12-06T10:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "film-07",
+    "name": "[Демо] Вокруг света за каникулы",
+    "country": "Казахстан",
+    "categories": [
+      "Приключения",
+      "Анимация"
+    ],
+    "duration": 98,
+    "year_of_issue": 2013,
+    "age": 0,
+    "link_img": "/media/demo-poster.svg",
+    "link_kinopoisk": null,
+    "link_video": "/media/demo.mp4",
+    "created_at": "2026-12-07T10:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "film-08",
+    "name": "[Демо] Обсерватория на холме",
+    "country": "Россия",
+    "categories": [
+      "Анимация"
+    ],
+    "duration": 101,
+    "year_of_issue": 2014,
+    "age": 6,
+    "link_img": null,
+    "link_kinopoisk": null,
+    "link_video": "/media/demo.mp4",
+    "created_at": "2026-12-08T10:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "film-09",
+    "name": "[Демо] Остров бумажных кораблей",
+    "country": "США",
+    "categories": [
+      "Документальный"
+    ],
+    "duration": 104,
+    "year_of_issue": 2015,
+    "age": 12,
+    "link_img": "/media/demo-poster.svg",
+    "link_kinopoisk": null,
+    "link_video": "/media/demo.mp4",
+    "created_at": "2026-12-01T10:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "film-10",
+    "name": "[Демо] Мастерская чудес",
+    "country": "Франция",
+    "categories": [
+      "Комедия",
+      "Фантастика"
+    ],
+    "duration": 107,
+    "year_of_issue": 2016,
+    "age": 0,
+    "link_img": null,
+    "link_kinopoisk": null,
+    "link_video": "/media/demo.mp4",
+    "created_at": "2026-12-02T10:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "film-11",
+    "name": "[Демо] Музыка дождя",
+    "country": "Япония",
+    "categories": [
+      "Фантастика"
+    ],
+    "duration": 110,
+    "year_of_issue": 2017,
+    "age": 6,
+    "link_img": "/media/demo-poster.svg",
+    "link_kinopoisk": null,
+    "link_video": "/media/demo.mp4",
+    "created_at": "2026-12-03T10:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "film-12",
+    "name": "[Демо] Подводная лаборатория",
+    "country": "Великобритания",
+    "categories": [
+      "Драма"
+    ],
+    "duration": 113,
+    "year_of_issue": 2018,
+    "age": 12,
+    "link_img": null,
+    "link_kinopoisk": null,
+    "link_video": "/media/demo.mp4",
+    "created_at": "2026-12-04T10:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "film-13",
+    "name": "[Демо] Друзья северного ветра",
+    "country": "Казахстан",
+    "categories": [
+      "Приключения",
+      "Анимация"
+    ],
+    "duration": 116,
+    "year_of_issue": 2019,
+    "age": 0,
+    "link_img": "/media/demo-poster.svg",
+    "link_kinopoisk": null,
+    "link_video": "/media/demo.mp4",
+    "created_at": "2026-12-05T10:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "film-14",
+    "name": "[Демо] Карта созвездий",
+    "country": "Россия",
+    "categories": [
+      "Анимация"
+    ],
+    "duration": 119,
+    "year_of_issue": 2020,
+    "age": 6,
+    "link_img": null,
+    "link_kinopoisk": null,
+    "link_video": "/media/demo.mp4",
+    "created_at": "2026-12-06T10:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "film-15",
+    "name": "[Демо] Тайна цветущего сада",
+    "country": "США",
+    "categories": [
+      "Документальный"
+    ],
+    "duration": 122,
+    "year_of_issue": 2021,
+    "age": 12,
+    "link_img": "/media/demo-poster.svg",
+    "link_kinopoisk": null,
+    "link_video": "/media/demo.mp4",
+    "created_at": "2026-12-07T10:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "film-16",
+    "name": "[Демо] Поезд в новый день",
+    "country": "Франция",
+    "categories": [
+      "Комедия",
+      "Фантастика"
+    ],
+    "duration": 125,
+    "year_of_issue": 2022,
+    "age": 0,
+    "link_img": null,
+    "link_kinopoisk": null,
+    "link_video": "/media/demo.mp4",
+    "created_at": "2026-12-08T10:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "film-17",
+    "name": "[Демо] Небольшое большое открытие",
+    "country": "Япония",
+    "categories": [
+      "Фантастика"
+    ],
+    "duration": 128,
+    "year_of_issue": 2023,
+    "age": 6,
+    "link_img": "/media/demo-poster.svg",
+    "link_kinopoisk": null,
+    "link_video": "/media/demo.mp4",
+    "created_at": "2026-12-01T10:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "film-18",
+    "name": "[Демо] За облаками",
+    "country": "Великобритания",
+    "categories": [
+      "Драма"
+    ],
+    "duration": 131,
+    "year_of_issue": 2024,
+    "age": 12,
+    "link_img": null,
+    "link_kinopoisk": null,
+    "link_video": "/media/demo.mp4",
+    "created_at": "2026-12-02T10:00:00Z",
+    "deleted": false
+  },
+  {
+    "key": "film-19",
+    "name": "[Демо] Архивная история",
+    "country": "Казахстан",
+    "categories": [
+      "Приключения",
+      "Анимация"
+    ],
+    "duration": 134,
+    "year_of_issue": 2025,
+    "age": 0,
+    "link_img": "/media/demo-poster.svg",
+    "link_kinopoisk": null,
+    "link_video": "/media/demo.mp4",
+    "created_at": "2026-12-03T10:00:00Z",
+    "deleted": true
+  },
+  {
+    "key": "film-20",
+    "name": "[Демо] Забытый маршрут",
+    "country": "Россия",
+    "categories": [
+      "Анимация"
+    ],
+    "duration": 137,
+    "year_of_issue": 2026,
+    "age": 6,
+    "link_img": null,
+    "link_kinopoisk": null,
+    "link_video": "/media/demo.mp4",
+    "created_at": "2026-12-04T10:00:00Z",
+    "deleted": true
+  }
+]

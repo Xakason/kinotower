@@ -1,6 +1,19 @@
 docs {
-  Kinotower REST API v1. Select Local and run requests in sequence.
+  Kinotower REST API v1. Run requests in sequence; Local environment is optional.
   Signup creates a temporary viewer; the final request deletes only that viewer.
   Load demo data first: php artisan db:seed --class=DemoSeeder
+}
+
+script:pre-request {
+  const defaults = {
+    baseUrl: "http://127.0.0.1:8000/api/v1",
+    email: "viewer1@demo.kinotower.test",
+    password: "DemoPass123!",
+    genderId: "1",
+    filmId: "1"
+  };
+  for (const [key, value] of Object.entries(defaults)) {
+    if (!bru.getEnvVar(key) && !bru.getVar(key)) bru.setVar(key, value);
+  }
 }
 
